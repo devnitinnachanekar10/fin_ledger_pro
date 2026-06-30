@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "49036408858",
+    "project_id": "finledgerpro",
+    "storage_bucket": "finledgerpro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:49036408858:android:b4b295c2ca7f16e69e39a3",
+        "android_client_info": {
+          "package_name": "com.example.fin_ledger_pro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "49036408858-ts6787ohfdd76r6750k6gh5sjdjtetlh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fin_ledger_pro",
+            "certificate_hash": "3b8320141250f950a99a974715c5039570a8d92f"
+          }
+        },
+        {
+          "client_id": "49036408858-f0mhgop9g4j43fr4fqpgdh22enu5ut52.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpCz8A6I4iHLG0mAFUmEM9-Gx8pocFuW4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "49036408858-f0mhgop9g4j43fr4fqpgdh22enu5ut52.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
